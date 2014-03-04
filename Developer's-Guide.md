@@ -65,4 +65,5 @@ Code style
 Do we want to set (approximate?) code style rules? PEP 8 is probably a pretty good starting point. What about comments, do we want to follow PEP 257, something else, or leave it more open?
 
 http://www.python.org/dev/peps/pep-0008/
+
 http://www.python.org/dev/peps/pep-0257/
