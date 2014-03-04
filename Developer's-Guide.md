@@ -1,0 +1,40 @@
+To add code to "master" branch of the repository, use the pull request mechanism.
+Small bug fixes with no potential to break things and with no need for feedback can be commited directly.
+Here is the official documentation on pull requests:
+
+https://help.github.com/articles/using-pull-requests
+
+The idea is to rougly follow what is called the Github Flow, in a "shared repository model" using the terminology above.
+This is a Git workflow that uses a single "master" branch and feature branches that are used to create pull requests.
+Here is an overview of how it works:
+
+http://guides.github.com/overviews/flow/
+
+For a more in-depth explanation, see for example this article:
+
+http://scottchacon.com/2011/08/31/github-flow.html
+
+While we do not really "deploy", many aspects of this workflow are still very useful.
+Note that all the operations can also be performed on the web, as explained here:
+
+https://help.github.com/articles/github-flow-in-the-browser
+
+In principle, one can also use the "fork and pull" model, but we probably have no specific reason to do so in our case.
+If it works better for you personally, feel free to use it, of course, but please make sure that you keep the fork private.
+From the perspective of the "master" branch, there is no difference between pull requests from the same repository and from a fork.
+However, if the feature branch is in the shared main repository, multiple people can contribute to it, either directly or using pull requests.
+
+You can open a pull request early for a branch with an unfinished feature to get feedback.
+Mark it as work in progress with the WIP tag so that it is clear it is not ready to merge.
+
+To ask for feedback from a specific person, mention them in the pull request so that they get notified.
+If you want a specific person to check and merge the pull request, you can assign it to them.
+If you want to indicate that you plan to merge it yourself, you can assign the pull request to yourself.
+People with write access to the main repository should probably usually merge their own pull requests, after potential feedback from other in the comments.
+Pull requests from people with read-only access need to be merged by someone with write access, after.
+
+If you have seen some else's pull request and think it should be merged, indicate it with a brief comment, as there is no voting mechanism on Github.
+You can even use one of the emoji that Github supports.
+You can go to town with these, but at least :+1: and :-1: are a quick way to say "I think this should go in" and "I don't think this should go in".
+
+http://www.emoji-cheat-sheet.com/
