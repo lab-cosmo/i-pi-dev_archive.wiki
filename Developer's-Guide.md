@@ -38,3 +38,28 @@ You can even use one of the emoji that Github supports.
 You can go to town with these, but at least :+1: and :-1: are a quick way to say "I think this should go in" and "I don't think this should go in".
 
 http://www.emoji-cheat-sheet.com/
+
+
+Meld
+----
+
+Meld is a visual diff and merge tool that can work with files as well as with whole directories.
+It can do both two- and three-way comparisons and has support for version control systems.
+
+http://meldmerge.org/
+
+On Linux, you can get it from you package manager, on Mac, both Homebrew and Macports have it.
+They say it should work on Windows as well, but I have never tried.
+
+It is a really cool tool, I have not found anything free/open that would be as good.
+There might be commercial tools that are as good or better, but they are usually part of some development environment.
+
+If you set it as your Git difftool, it can be used to show the diff between arbitrary commits or branches.
+That can be useful to review pull requests (diff against the remote branch), as the side-by-side diff view is much better for complicated changes.
+If anyone is interested, I can share my settings and workflow (Ondrej).
+
+
+Coding style
+------------
+
+Do we want to set (approximate?) code style rules? PEP 8 is probably a pretty good starting point.
