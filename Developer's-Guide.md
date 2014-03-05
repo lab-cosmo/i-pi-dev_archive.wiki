@@ -59,6 +59,14 @@ That can be useful to review pull requests (diff against the remote branch), as 
 If anyone is interested, I can share my settings and workflow (Ondrej).
 
 
+Issues tracker
+--------------
+
+Use the "Issues" feature of Github to track bugs and enhancement proposals, but also questions or other issues we might want to discuss. Mentioning an open issue in a commit or pull request in one of the below listed ways can be used to close it.
+
+https://help.github.com/articles/closing-issues-via-commit-messages
+
+
 Code style
 ----------
 
