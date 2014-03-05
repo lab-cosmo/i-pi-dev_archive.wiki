@@ -1,3 +1,9 @@
+The following guidelines for developers should help us collaborate on the project in a way that is convenient as well as efficient.
+They are work in progress and suggestions are welcome.
+
+Contributing code using pull requests
+-------------------------------------
+
 To add code to "master" branch of the repository, use the pull request mechanism.
 Small bug fixes with no potential to break things and with no need for feedback can be commited directly.
 Here is the official documentation on pull requests:
