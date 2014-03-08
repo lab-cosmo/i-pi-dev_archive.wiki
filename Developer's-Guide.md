@@ -36,6 +36,7 @@ Mark it as work in progress with the WIP tag so that it is clear it is not ready
 To ask for feedback from a specific person, mention them in the pull request so that they get notified.
 If you want a specific person to check and merge the pull request, you can assign it to them.
 If you want to indicate that you plan to merge it yourself, you can assign the pull request to yourself.
+Please do not merge pull requests that are assigned to someone else.
 People with write access to the main repository should probably usually merge their own pull requests, after potential feedback from other in the comments.
 Pull requests from people with read-only access need to be merged by someone with write access, after.
 
