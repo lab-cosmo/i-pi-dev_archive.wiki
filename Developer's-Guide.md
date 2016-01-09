@@ -65,20 +65,20 @@ If you set it as your Git difftool, it can be used to show the diff between arbi
 That can be useful to review pull requests (diff against the remote branch), as the side-by-side diff view is much better for complicated changes.
 If anyone is interested, I can share my settings and workflow (Ondrej).
 
+TODO: Explicit instructions for configuring difftool and how to use Meld as a mergetool.
+
 
 Issues tracker
 --------------
 
-Use the "Issues" feature of Github to track bugs and enhancement proposals, but also questions or other issues we might want to discuss. Mentioning an open issue in a commit or pull request in one of the below listed ways can be used to close it.
-
-https://help.github.com/articles/closing-issues-via-commit-messages
+Use the "Issues" feature of Github to track bugs and enhancement proposals, but also questions or other issues we might want to discuss. Mentioning an open issue in a commit or pull request in [one of these ways](https://help.github.com/articles/closing-issues-via-commit-messages) can be used to close it.
 
 
 Code style
 ----------
 
-Do we want to set (approximate?) code style rules? PEP 8 is probably a pretty good starting point. What about comments, do we want to follow PEP 257, something else, or leave it more open?
+(PEP 8)[http://www.python.org/dev/peps/pep-0008/] is a pretty good starting point for Python style rules. You can use the tool `flake8` to run `pep8` and `pyflakes` together.
 
-http://www.python.org/dev/peps/pep-0008/
+TODO: Explain details, give links and examples of use, set exceptions (long lines, for example).
 
-http://www.python.org/dev/peps/pep-0257/
+What about comments, do we want to follow (PEP 257)[http://www.python.org/dev/peps/pep-0257/], something else, or leave it more open?
