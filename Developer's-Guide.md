@@ -77,8 +77,8 @@ Use the "Issues" feature of Github to track bugs and enhancement proposals, but 
 Code style
 ----------
 
-(PEP 8)[http://www.python.org/dev/peps/pep-0008/] is a pretty good starting point for Python style rules. You can use the tool `flake8` to run `pep8` and `pyflakes` together.
+[PEP 8](http://www.python.org/dev/peps/pep-0008/) is a pretty good starting point for Python style rules. You can use the tool `flake8` to run `pep8` and `pyflakes` together.
 
 TODO: Explain details, give links and examples of use, set exceptions (long lines, for example).
 
-What about comments, do we want to follow (PEP 257)[http://www.python.org/dev/peps/pep-0257/], something else, or leave it more open?
+What about comments, do we want to follow [PEP 257](http://www.python.org/dev/peps/pep-0257/), something else, or leave it more open?
