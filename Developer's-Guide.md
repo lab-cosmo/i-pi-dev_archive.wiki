@@ -9,6 +9,10 @@ Few rules to make our lives easier
 
 This is are the most important point about PEP8 (see below).
 
+### Setting up your editor to simplify our lives:
+- Geany: https://wiki.geany.org/howtos/check_python_code
+- Vim: [good luck](https://github.com/nvie/vim-flake8)
+
 
 Contributing code using pull requests
 -------------------------------------
