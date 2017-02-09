@@ -1,6 +1,15 @@
 The following guidelines for developers should help us collaborate on the project in a way that is convenient as well as efficient.
 They are work in progress and suggestions are welcome.
 
+Few rules to make our lives easier
+----------------------------------
+
+- Use 4 spaces indentation
+- Remove trailing whitespaces (make merging much easier)
+
+This is are the most important point about PEP8 (see below).
+
+
 Contributing code using pull requests
 -------------------------------------
 
