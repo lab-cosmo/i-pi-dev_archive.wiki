@@ -15,7 +15,9 @@ This is are the most important point about PEP8 (see below).
 
 if you do not want to bother with settings your preferred editor, at least use the following command before committing:
 ```
-for f in $(git diff --name-only --diff-filter=A   HEAD | grep  '\.py' ); do sed -i 's/\s*$//g' $f; done
+for f in $(git diff --name-only --diff-filter=A   HEAD | grep  '\.py' ); do 
+    sed -i 's/\s*$//g' $f; 
+done
 ```
 that removes trailing spaces from the .py files you are committing.
 
