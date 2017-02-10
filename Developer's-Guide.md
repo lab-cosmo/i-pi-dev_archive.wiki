@@ -13,17 +13,23 @@ This is are the most important point about PEP8 (see below).
 - Geany: https://wiki.geany.org/howtos/check_python_code
 - Vim: [good luck](https://github.com/nvie/vim-flake8)
 
+if you do not want to bother with settings your preferred editor, at least use the following command before committing:
+```
+for f in $(git diff --name-only --diff-filter=A   HEAD | grep  '\.py' ); do sed -i 's/\s*$//g' $f; done
+```
+that removes trailing spaces from the .py files you are committing.
+
 
 Contributing code using pull requests
 -------------------------------------
 
 To add code to "master" branch of the repository, use the pull request mechanism.
-Small bug fixes with no potential to break things and with no need for feedback can be commited directly.
+Small bug fixes with no potential to break things and with no need for feedback can be committed directly.
 Here is the official documentation on pull requests:
 
 https://help.github.com/articles/using-pull-requests
 
-The idea is to rougly follow what is called the Github Flow, in a "shared repository model" using the terminology above.
+The idea is to roughly follow what is called the Github Flow, in a "shared repository model" using the terminology above.
 This is a Git workflow that uses a single "master" branch and feature branches that are used to create pull requests.
 Here is an overview of how it works:
 
