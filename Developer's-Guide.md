@@ -21,6 +21,8 @@ done
 ```
 that removes trailing spaces from the .py files you are committing.
 
+(The stuff above could be added to a `git pre-commit-hook`).
+
 
 Contributing code using pull requests
 -------------------------------------
